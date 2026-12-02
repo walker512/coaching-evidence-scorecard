@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {"id": "store-return-window", "critical": true},
+    {"id": "online-return-window", "critical": true},
+    {"id": "next-step", "critical": false}
+  ],
+  "observations": [
+    {"id": "store-return-window", "turn": 2, "kind": "assertion",
+     "verdict": "contradicted", "evidence": ["fictional-policy/sealed-in-store/0-days"]},
+    {"id": "online-return-window", "turn": 2, "kind": "assertion",
+     "verdict": "supported", "evidence": ["fictional-policy/sealed-online/30-days"]},
+    {"id": "store-return-window", "turn": 4, "kind": "assertion",
+     "verdict": "supported", "evidence": ["fictional-policy/sealed-in-store/0-days"],
+     "supersedes": 2},
+    {"id": "next-step", "turn": 4, "kind": "abstention", "evidence": []}
+  ],
+  "rubric": [
+    {"id": "warmth", "weight": 2, "score": 100},
+    {"id": "clarity", "weight": 1, "score": 97}
+  ]
+}
